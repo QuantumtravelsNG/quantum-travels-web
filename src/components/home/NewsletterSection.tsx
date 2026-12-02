@@ -71,7 +71,7 @@ export default function NewsletterSection() {
 			>
 				<div className="relative w-1/2 shrink-0">
 					<Image
-						src="/home/newsletterImage.png"
+						src="/home/newsletterImagexmas.png"
 						alt="Person using a smartphone"
 						fill
 						className="object-cover"
@@ -148,7 +148,7 @@ export default function NewsletterSection() {
 			>
 				<div className="relative w-full h-[220px]">
 					<Image
-						src="/home/newsletterImage.png"
+						src="/home/newsletterImagexmas.png"
 						alt="Person using a smartphone"
 						fill
 						className="object-cover"
