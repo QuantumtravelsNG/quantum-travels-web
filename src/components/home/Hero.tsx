@@ -65,7 +65,7 @@ export default function Hero({
 			</div> */}
 
 			{/* AS REQUESTED BY THE QUANTUM TRAVELS TEAM */}
-			<div className="absolute inset-0 z-10 flex items-center">
+			{/*<div className="absolute inset-0 z-10 flex items-center">
 				<div className="w-full max-w-360 mx-auto px-8 md:px-36">
 					<h1 className="text-2xl md:text-[44px] font-bold text-text leading-snug md:leading-tight mb-4">
 						World-Class-Corporate
@@ -90,7 +90,7 @@ export default function Hero({
 						</Button>
 					</Link>
 				</div>
-			</div>
+			</div>*/}
 		</section>
 	);
 }
