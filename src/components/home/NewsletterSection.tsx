@@ -148,7 +148,7 @@ export default function NewsletterSection() {
 			>
 				<div className="relative w-full h-[220px]">
 					<Image
-						src="/home/newsletterImage"
+						src="/home/newsletterImage.png"
 						alt="Person using a smartphone"
 						fill
 						className="object-cover"
