@@ -64,6 +64,12 @@ const branchContacts = [
 		phones: ["+234 701 412 2465"],
 	},
 	{
+		label: "Port Harcourt",
+		address:
+			"Imperial Plaza, Plot 129/131, Olu Obasanjo Road, Port Harcourt, Rivers State",
+		phones: ["+234 707 800 8080"],
+	},
+	{
 		label: "Quantum Logistics",
 		address: "+234 812 293 4216, logistics@quantumtravelsng.com",
 		phones: [""],
@@ -456,7 +462,7 @@ export default function ContactUsContent() {
 					<div className="mt-6 border-l-4 border-[#9e328a] pl-4 md:mt-7 md:border-l-8 md:pl-8">
 						<div className="space-y-5 md:space-y-6">
 							<ContactBlock label="Opening Hours">
-								8:00AM -5:00PM, Saturday & Sunday Close
+								Monday - Friday: 8:00AM -5:00PM, Saturday & Sunday Close
 							</ContactBlock>
 
 							<ContactBlock label="Contact">
