@@ -462,7 +462,8 @@ export default function ContactUsContent() {
 					<div className="mt-6 border-l-4 border-[#9e328a] pl-4 md:mt-7 md:border-l-8 md:pl-8">
 						<div className="space-y-5 md:space-y-6">
 							<ContactBlock label="Opening Hours">
-								Monday - Friday: 8:00AM -5:00PM, Saturday & Sunday: Closed
+								<p>Monday - Friday: 8:00AM -5:00PM</p>
+								<p>Saturday & Sunday: Closed</p>
 							</ContactBlock>
 
 							<ContactBlock label="Contact">
